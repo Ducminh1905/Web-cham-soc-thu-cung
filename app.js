@@ -25,6 +25,17 @@ app.get('/', (req, res) => {
   res.render('home')
 })
 
+// Trang dịch vụ
+app.get('/services', (req, res) => {
+  res.render('services')
+})
+
+// Trang liên hệ
+app.get('/contact', (req, res) => {
+  res.render('contact')
+})
+
+
 // Trang đặt lịch
 app.get('/book', (req, res) => {
   res.render('book')
@@ -44,11 +55,9 @@ app.post('/book', async (req, res) => {
 
     await booking.save()
 
-    res.send(`
-      <h2>✅ Đặt lịch thành công!</h2>
-      <a href="/">Về trang chủ</a>
-    `)
-  } catch (error) {
+      res.render("success")
+
+      } catch (error) {
     res.send("❌ Lỗi khi đặt lịch: " + error.message)
   }
 })
