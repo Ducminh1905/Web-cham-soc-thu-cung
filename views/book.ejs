@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Đặt lịch chăm sóc thú cưng</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">🐾 PetCare</div>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/services">Services</a>
+    <a href="/book">Book</a>
+    <a href="/contact">Contact</a>
+  </nav>
+</header>
+
+<section style="padding:60px 10%">
+  <h2 style="text-align:center; margin-bottom:30px;">
+    🐶 Đặt lịch chăm sóc thú cưng
+  </h2>
+
+  <form 
+    action="/book" 
+    method="POST" 
+    style="max-width:500px; margin:auto; background:#fff; padding:30px; border-radius:15px; box-shadow:0 0 15px rgba(0,0,0,0.1)"
+  >
+
+    <label>Họ tên chủ</label>
+    <input type="text" name="ownerName" required>
+
+    <label>Số điện thoại</label>
+    <input type="text" name="phone" required>
+
+    <label>Tên thú cưng</label>
+    <input type="text" name="petName" required>
+
+    <label>Dịch vụ</label>
+    <select name="service" required>
+      <option value="Tắm & vệ sinh">Tắm & vệ sinh</option>
+      <option value="Cắt tỉa lông">Cắt tỉa lông</option>
+      <option value="Chăm sóc sức khỏe">Chăm sóc sức khỏe</option>
+    </select>
+
+    <label>Ngày hẹn</label>
+    <input type="date" name="date" required>
+
+    <label>Ghi chú</label>
+    <textarea name="note"></textarea>
+
+    <button type="submit" class="btn" style="border:none; width:100%; margin-top:20px;">
+      Xác nhận đặt lịch
+    </button>
+
+  </form>
+
+</section>
+
+</body>
+</html>

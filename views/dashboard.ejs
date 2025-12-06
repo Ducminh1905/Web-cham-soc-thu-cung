@@ -1,0 +1,31 @@
+<h1>Admin dashboard</h1>
+
+<table border="1">
+  <tr>
+    <th>Pet</th>
+    <th>Service</th>
+    <th>Date</th>
+    <th>Status</th>
+    <th>Update</th>
+  </tr>
+
+  <% bookings.forEach(b => { %>
+    <tr>
+      <td><%= b.petName %></td>
+      <td><%= b.service %></td>
+      <td><%= b.date %></td>
+      <td><%= b.status %></td>
+
+      <td>
+        <form action="/admin/update/<%= b._id %>" method="POST">
+          <select name="status">
+            <option>pending</option>
+            <option>confirmed</option>
+            <option>completed</option>
+          </select>
+          <button>Save</button>
+        </form>
+      </td>
+    </tr>
+  <% }) %>
+</table>
