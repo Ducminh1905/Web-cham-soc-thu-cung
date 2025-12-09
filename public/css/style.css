@@ -167,3 +167,62 @@ textarea {
   font-weight: bold;
   color: #27ae60;
 }
+/* ===== ADMIN PAGE ===== */
+
+.admin-container {
+  width: 80%;
+  margin: 50px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.07);
+}
+
+.admin-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #4e89ff;
+  font-weight: bold;
+}
+
+/* Booking list */
+.booking-list {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.booking-item {
+  background: #f1f5ff;
+  border-left: 5px solid #4e89ff;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.booking-item:hover {
+  transform: translateX(5px);
+  background: #e8efff;
+}
+
+.booking-item strong {
+  color: #333;
+  font-size: 18px;
+}
+
+.booking-meta {
+  margin-top: 5px;
+  font-size: 15px;
+  color: #555;
+}
+
+.booking-note {
+  margin-top: 8px;
+  font-style: italic;
+  color: #666;
+}
+.navbar nav a.active {
+  text-decoration: underline;
+  font-weight: 700;
+}

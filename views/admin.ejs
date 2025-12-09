@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin - Bookings</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<%- include('partials/header') %>
+
+<div class="admin-container">
+    <h2>Danh sách đặt lịch</h2>
+
+    <% if (bookings.length === 0) { %>
+        <p style="text-align:center;">Chưa có ai đặt lịch.</p>
+    <% } else { %>
+        <ul class="booking-list">
+            <% bookings.forEach((b, i) => { %>
+                <li class="booking-item">
+                    <strong><%= i + 1 %>. <%= b.ownerName %></strong>
+                    <div class="booking-meta">
+                        📞 <%= b.phone %> — 
+                        🐾 <%= b.petName %> — 
+                        🛠 <%= b.service %> — 
+                        📅 <%= b.date %>
+                    </div>
+
+                    <% if (b.note && b.note.trim() !== "") { %>
+                        <div class="booking-note">
+                            "<%= b.note %>"
+                        </div>
+                    <% } %>
+                </li>
+            <% }) %>
+        </ul>
+    <% } %>
+</div>
+
+</body>
+</html>
